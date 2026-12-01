@@ -38,7 +38,7 @@ More information [here](https://www.sns.it/it/corsoinsegnamento/minimal-surfaces
 | 24/11/2026 2pm | Aula Marie Curie | Existence of minimal surfaces via eigenvalue optimization |
 | 26/11/2026 4pm | Aula Fermi | Index - topology estimates for minimal hypersurfaces in the sphere |
 | 30/11/2026 2pm | Aula Bianchi Scienze | Exercise class |
-| 01/12/2026 2pm | Aula Bianchi Scienze |  |
+| 01/12/2026 2pm | Aula Bianchi Scienze | Index - topology estimates for minimal surfaces in 3-manifolds with positive Ricci |
 | 03/12/2026 4pm | Aula Mancini |  |
 | 08/12/2026 2pm | *NO CLASS* |  |
 | 10/12/2026 4pm | Aula Fermi |  |
