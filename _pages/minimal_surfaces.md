@@ -36,7 +36,7 @@ More information [here](https://www.sns.it/it/corsoinsegnamento/minimal-surfaces
 | 17/11/2026 2pm | Aula Bianchi Scienze | Choi-Schoen compactness |
 | 19/11/2026 4pm | Aula Mancini | End Choi-Schoen compactness, start minimal surfaces in spheres and spectral theory |
 | 24/11/2026 2pm | Aula Marie Curie | Existence of minimal surfaces via eigenvalue optimization |
-| 26/11/2026 4pm | Aula Fermi |  |
+| 26/11/2026 4pm | Aula Fermi | Index - topology estimates for minimal hypersurfaces in the sphere |
 | 30/11/2026 2pm | Aula Bianchi Scienze | Exercise class |
 | 01/12/2026 2pm | Aula Bianchi Scienze |  |
 | 03/12/2026 4pm | Aula Mancini |  |
