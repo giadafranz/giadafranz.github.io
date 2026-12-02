@@ -13,7 +13,7 @@ Built with [Jekyll](https://jekyllrb.com/) and the [al-folio](https://github.com
 | Teaching                | `_pages/teaching.md`                                   |
 | Minimal surfaces course | `_pages/minimal_surfaces.md` (PDFs in `assets/pdf/`)   |
 | Reading seminar         | `_pages/reading_seminar.md`                            |
-| News                    | `_news/` (example announcements in `_news_templates/`) |
+| News                    | `_news/` (copy an existing announcement to add one)    |
 | Site settings           | `_config.yml`                                          |
 
 ## Publishing
