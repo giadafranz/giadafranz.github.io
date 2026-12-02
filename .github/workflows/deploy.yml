@@ -64,6 +64,11 @@ on:
 permissions:
   contents: write
 
+# Run deploys one at a time so an older commit can never overwrite a newer one.
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   deploy:
     # available images: https://github.com/actions/runner-images#available-images
