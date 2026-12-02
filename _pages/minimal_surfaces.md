@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /minimal_surfaces/
-title: minimal_surfaces
+title: Minimal surfaces
 exclude: false
 description:
 nav: false

@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /reading_seminar/
-title: reading_seminar
+title: Reading seminar
 exclude: false
 description:
 nav: false
