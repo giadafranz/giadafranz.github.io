@@ -34,7 +34,7 @@ More information [here](https://www.sns.it/it/corsoinsegnamento/minimal-surfaces
 | 26/11/2026 4pm | Aula Fermi           | Index - topology estimates for minimal hypersurfaces in the sphere                                            |
 | 30/11/2026 2pm | Aula Bianchi Scienze | Exercise class                                                                                                |
 | 01/12/2026 2pm | Aula Bianchi Scienze | Index - topology estimates for minimal surfaces in 3-manifolds with positive Ricci                            |
-| 03/12/2026 4pm | Aula Mancini         |                                                                                                               |
+| 03/12/2026 4pm | Aula Mancini         | Lawson-Simons conjecture, torus rigidity theorem, and a little overview on minimal surfaces in negative curvature                                                                                                              |
 | 08/12/2026 2pm | _NO CLASS_           |                                                                                                               |
 | 10/12/2026 4pm | Aula Fermi           |                                                                                                               |
 | 15/12/2026 2pm | Aula Bianchi Scienze |                                                                                                               |
