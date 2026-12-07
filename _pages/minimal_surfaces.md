@@ -37,6 +37,7 @@ More information [here](https://www.sns.it/it/corsoinsegnamento/minimal-surfaces
 | 03/12/2026 4pm | Aula Mancini         | Lawson-Simons conjecture, torus rigidity theorem, and a little overview on minimal surfaces in negative curvature                                                                                                              |
 | 08/12/2026 2pm | _NO CLASS_           |                                                                                                               |
 | 10/12/2026 4pm | Aula Fermi           |                                                                                                               |
+| 11/12/2026 10am | Aula Fermi           | Possible topics for the exam                                                                                                              |
 | 15/12/2026 2pm | Aula Bianchi Scienze |                                                                                                               |
 | 17/12/2026 4pm | Aula Russo           |                                                                                                               |
 
