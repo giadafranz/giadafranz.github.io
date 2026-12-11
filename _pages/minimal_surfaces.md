@@ -36,7 +36,7 @@ More information [here](https://www.sns.it/it/corsoinsegnamento/minimal-surfaces
 | 01/12/2026 2pm | Aula Bianchi Scienze | Index - topology estimates for minimal surfaces in 3-manifolds with positive Ricci                            |
 | 03/12/2026 4pm | Aula Mancini         | Lawson-Simons conjecture, torus rigidity theorem, and a little overview on minimal surfaces in negative curvature                                                                                                              |
 | 08/12/2026 2pm | _NO CLASS_           |                                                                                                               |
-| 10/12/2026 4pm | Aula Fermi           |                                                                                                               |
+| 10/12/2026 4pm | Aula Fermi           | Introduction to Almgren-Pitts and Simon-Smith min-max theories for minimal surfaces                                                                                                              |
 | 11/12/2026 10am | Aula Fermi           | Possible topics for the exam                                                                                                              |
 | 15/12/2026 2pm | Aula Bianchi Scienze |                                                                                                               |
 | 17/12/2026 4pm | Aula Russo           |                                                                                                               |
@@ -58,6 +58,7 @@ The transcription of the handwritten notes into LaTex is currently partially aut
 | 28/10/2026 | [Exercise sheet 1](../assets/pdf/ex_sheet_01.pdf) | Minimal surfaces in Euclidean space |
 | 09/11/2026 | [Exercise sheet 2](../assets/pdf/ex_sheet_02.pdf) | Basics of spectral theory           |
 | 20/11/2026 | [Exercise sheet 3](../assets/pdf/ex_sheet_03.pdf) | Minimal surfaces in the sphere      |
+| 20/11/2026 | [Exercise sheet 4](../assets/pdf/ex_sheet_04.pdf) | Free boundary minimal surfaces      |
 
 <div class="mb-4"></div>
 
