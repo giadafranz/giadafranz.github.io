@@ -38,8 +38,8 @@ More information [here](https://www.sns.it/it/corsoinsegnamento/minimal-surfaces
 | 08/12/2026 2pm | _NO CLASS_           |                                                                                                               |
 | 10/12/2026 4pm | Aula Fermi           | Introduction to Almgren-Pitts and Simon-Smith min-max theories for minimal surfaces                                                                                                              |
 | 11/12/2026 10am | Aula Fermi           | Possible topics for the exam                                                                                                              |
-| 15/12/2026 2pm | Aula Bianchi Scienze |                                                                                                               |
-| 17/12/2026 4pm | Aula Russo           |                                                                                                               |
+| 15/12/2026 2pm | Aula Bianchi Scienze | Some elements of the proof of the min-max theorem                                                                                                              |
+| 17/12/2026 4pm | Aula Russo           |  More applications of the min-max, recent developments and open problems                                                                                                             |
 
 <div class="mb-4"></div>
 
@@ -59,6 +59,12 @@ The transcription of the handwritten notes into LaTex is currently partially aut
 | 09/11/2026 | [Exercise sheet 2](../assets/pdf/ex_sheet_02.pdf) | Basics of spectral theory           |
 | 20/11/2026 | [Exercise sheet 3](../assets/pdf/ex_sheet_03.pdf) | Minimal surfaces in the sphere      |
 | 20/11/2026 | [Exercise sheet 4](../assets/pdf/ex_sheet_04.pdf) | Free boundary minimal surfaces      |
+
+<div class="mb-4"></div>
+
+### Exam
+
+The exam consists of a standard oral exam or a seminar on a chosen topic. Here is a [list of possible topics](../assets/pdf/exam_topics.pdf). Please discuss with me before choosing a topic not in the list.
 
 <div class="mb-4"></div>
 
